@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pendataan Desa</string>
+    <string name="hint_nik">NIK</string>
+    <string name="hint_nama">Nama</string>
+    <string name="hint_alamat">Alamat</string>
+    <string name="hint_rt">RT</string>
+    <string name="hint_rw">RW</string>
+    <string name="hint_fasilitator">Fasilitator</string>
+    <string name="hint_kategori">Kategori</string>
+    <string name="hint_search">Cari penduduk</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="kategori_ms">MS</string>
+    <string name="kategori_tms">TMS</string>
+    <string name="kategori_lainnya">Lainnya</string>
+    <string name="alert_no_data">Data tidak ditemukan</string>
+    <string name="alert_data_saved">Data berhasil disimpan</string>
+    <string name="alert_credetial_required">Username dan Password harus diisi</string>
+    <string name="alert_credential_not_valid">Username atau Password salah</string>
+    <string name="alert_empty_fasilitator">Masukkan nama fasilitator terlebih dahulu</string>
+    <string name="alert_no_data_for_fasilitator">Tidak ada data untuk fasilitator tersebut</string>
+    <string name="toast_csv_saved">Data CSV berhasil disimpan</string>
+    <string name="btn_login">Masuk</string>
+    <string name="btn_logout">Keluar</string>
+    <string name="btn_add">Tambahkan</string>
+    <string name="btn_save">Simpan</string>
+    <string name="btn_download">Unduh</string>
+    <string name="header_list">Data penduduk</string>
+    <string name="header_pendataan">Detail penduduk</string>
+    <string name="csv_header">NIK,Nama,Alamat,RT,RW,Fasilitator,Kategori</string>
+</resources>

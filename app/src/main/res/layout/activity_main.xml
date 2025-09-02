@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mainScrollView"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fillViewport="true"
+    android:background="@color/backgroundLightBlue">
+
+    <LinearLayout
+        android:id="@+id/mainContent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp" >
+
+        <ImageView
+            android:id="@+id/logoImage"
+            android:src="@drawable/ic_logo"
+            android:layout_width="124dp"
+            android:layout_height="56dp"
+            android:layout_marginVertical="24dp"
+            android:importantForAccessibility="no"
+            android:layout_gravity="center" />
+
+        <!-- ====== DAFTAR PENDUDUK ====== -->
+        <TextView
+            android:id="@+id/labelDaftarPenduduk"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/header_list"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp"
+            android:textAlignment="center"
+            android:textColor="@color/black" />
+
+        <EditText
+            android:id="@+id/searchInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_search"
+            android:inputType="text"
+            android:importantForAutofill="no"
+            android:paddingVertical="12dp"
+            android:paddingHorizontal="20dp"
+            android:background="@drawable/bg_rounded_white"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/dataKosongText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/alert_no_data"
+            android:textSize="16sp"
+            android:textColor="@color/black"
+            android:gravity="center"
+            android:visibility="gone"
+            android:layout_marginBottom="12dp" />
+
+        <ListView
+            android:id="@+id/listViewPenduduk"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:divider="@color/backgroundLightBlue"
+            android:dividerHeight="2dp"
+            android:background="@drawable/bg_rounded_white"
+            android:overScrollMode="never"
+            android:scrollbars="none"
+            android:layout_marginBottom="16dp"
+            tools:ignore="NestedScrolling" />
+
+        <!-- ====== FORM PENDATAAN ====== -->
+        <TextView
+            android:id="@+id/headerText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/header_pendataan"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginVertical="24dp"
+            android:textColor="@color/black"
+            android:gravity="center" />
+
+        <!-- NIK -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                android:text="@string/hint_nik"
+                android:textColor="@color/black"
+                android:gravity="center_vertical" />
+
+            <EditText
+                android:id="@+id/nikInput"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/bg_rounded_white"
+                android:paddingVertical="12dp"
+                android:paddingHorizontal="20dp"
+                android:importantForAutofill="no"
+                android:inputType="text" />
+        </LinearLayout>
+
+        <!-- Nama -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                android:text="@string/hint_nama"
+                android:textColor="@color/black"
+                android:gravity="center_vertical" />
+
+            <EditText
+                android:id="@+id/namaInput"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/bg_rounded_white"
+                android:paddingVertical="12dp"
+                android:paddingHorizontal="20dp"
+                android:importantForAutofill="no"
+                android:inputType="text" />
+        </LinearLayout>
+
+        <!-- Alamat -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                android:text="@string/hint_alamat"
+                android:textColor="@color/black"
+                android:gravity="center_vertical" />
+
+            <EditText
+                android:id="@+id/alamatInput"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/bg_rounded_white"
+                android:paddingVertical="12dp"
+                android:paddingHorizontal="20dp"
+                android:importantForAutofill="no"
+                android:inputType="text" />
+        </LinearLayout>
+
+        <!-- RT -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                android:text="@string/hint_rt"
+                android:textColor="@color/black"
+                android:gravity="center_vertical" />
+
+            <EditText
+                android:id="@+id/rtInput"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/bg_rounded_white"
+                android:paddingVertical="12dp"
+                android:paddingHorizontal="20dp"
+                android:importantForAutofill="no"
+                android:inputType="text" />
+        </LinearLayout>
+
+        <!-- RW -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                android:text="@string/hint_rw"
+                android:textColor="@color/black"
+                android:gravity="center_vertical" />
+
+            <EditText
+                android:id="@+id/rwInput"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/bg_rounded_white"
+                android:paddingVertical="12dp"
+                android:paddingHorizontal="20dp"
+                android:importantForAutofill="no"
+                android:inputType="text" />
+        </LinearLayout>
+
+        <!-- Kategori -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                android:text="@string/hint_kategori"
+                android:textColor="@color/black"
+                android:gravity="center_vertical" />
+
+            <Spinner
+                android:id="@+id/kategoriSpinner"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:paddingHorizontal="12dp"
+                android:background="@drawable/bg_rounded_white" />
+        </LinearLayout>
+
+        <!-- Fasilitator -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                android:text="@string/hint_fasilitator"
+                android:textColor="@color/black"
+                android:gravity="center_vertical" />
+
+            <EditText
+                android:id="@+id/fasilitatorInput"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/bg_rounded_white"
+                android:paddingVertical="12dp"
+                android:paddingHorizontal="20dp"
+                android:importantForAutofill="no"
+                android:inputType="text" />
+        </LinearLayout>
+
+        <!-- Tombol -->
+        <LinearLayout
+            style="?android:attr/buttonBarStyle"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:layout_marginBottom="24dp">
+
+            <Button
+                android:id="@+id/btnSave"
+                style="?android:attr/buttonBarButtonStyle"
+                android:text="@string/btn_save"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="6dp"
+                android:background="@drawable/bg_button_rounded"
+                android:textColor="@android:color/white" />
+
+            <Button
+                android:id="@+id/btnDownload"
+                style="?android:attr/buttonBarButtonStyle"
+                android:text="@string/btn_download"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#BDBDBD"
+                android:background="@drawable/bg_button_rounded"
+                android:textColor="@android:color/white" />
+        </LinearLayout>
+
+        <!-- Tombol Logout -->
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_logout"
+            android:textColor="#B00020"
+            android:background="@drawable/bg_button_logout"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginBottom="16dp"
+            android:paddingVertical="12dp" />
+
+    </LinearLayout>
+</ScrollView>
